@@ -2,13 +2,11 @@ import express from "express";
 import fetch from "node-fetch";
 import { createObjectCsvWriter } from "csv-writer";
 import cors from "cors";
-import dotenv from "dotenv";
-dotenv.config();
 
 const app = express();
 const PORT = 3001;
 
-const CENSUS_KEY = c0599d0d99ca436845df725737a285d69d869f8b
+const CENSUS_KEY = "c0599d0d99ca436845df725737a285d69d869f8b"
 
 app.use(
   cors({
